@@ -24,41 +24,23 @@ I enjoy automating infrastructure, improving deployment workflows, troubleshooti
 
 ### ☁️ Cloud & Infrastructure
 
+**AWS Services:** EC2, VPC, IAM, EBS, EFS, S3, ELB, Auto Scaling, AMI, CloudWatch
 
 
-\
-
-
-**AWS Services:** EC2, VPC, IAM, EBS, EFS, S3, ELB, Auto Scaling, AMI, CloudWatch.
 
 ### ⚙️ DevOps & CI/CD
 
+Jenkins, Ansible, GitHub Actions
 
 
+🐳 Containers & Orchestration
 
-
-\
-
-
-### 🐳 Containers & Orchestration
-
-
-\
-
-
-### 💻 Programming & Scripting
-
-
-\
+OpenShift, Kubernetes, Docker\
 
 
 ### 📊 Monitoring, Security & Quality
 
-
-\
-
-
-**Other Tools:** Checkmarx, Synopsys Coverity, Dynatrace, Kibana, Nagios, CheckMK, Jira, Confluence, ServiceNow, Eggplant.
+**&#x20;Checkmarx, Synopsys Coverity, Dynatrace, Kibana, Nagios, CheckMK, Jira, Confluence, ServiceNow, Eggplant.**
 
 ---
 
