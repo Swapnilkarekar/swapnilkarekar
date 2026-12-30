@@ -13,34 +13,11 @@ I enjoy automating infrastructure, improving deployment workflows, troubleshooti
 - 🐳 Containerization and orchestration using Docker, Kubernetes, and OpenShift.
 - 🚀 GitOps-based application deployments using ArgoCD.
 - 🖥️ Linux administration and large-scale infrastructure management.
-- 🔐 Source code quality and security integration.
-- 📊 Enterprise monitoring and observability.
+- 🔐 Source code quality and security integration - Synopsys Coverity, Eggplant.
+- 📊 Enterprise monitoring and observability Checkmarx, Dynatrace, Kibana, Nagios, CheckMK.
+- ⚙️ Jira, Confluence, ServiceNow.
 - 🏆 AWS Certified Solutions Architect – Associate.
 - 📍 Pune, Maharashtra, India.
-
----
-
-## 🛠️ Technical Skills
-
-### ☁️ Cloud & Infrastructure
-
-**AWS Services:** EC2, VPC, IAM, EBS, EFS, S3, ELB, Auto Scaling, AMI, CloudWatch
-
-
-
-### ⚙️ DevOps & CI/CD
-
-Jenkins, Ansible, GitHub Actions
-
-
-🐳 Containers & Orchestration
-
-OpenShift, Kubernetes, Docker\
-
-
-### 📊 Monitoring, Security & Quality
-
-**&#x20;Checkmarx, Synopsys Coverity, Dynatrace, Kibana, Nagios, CheckMK, Jira, Confluence, ServiceNow, Eggplant.**
 
 ---
 
