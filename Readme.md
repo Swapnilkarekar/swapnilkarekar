@@ -76,15 +76,7 @@ I enjoy automating infrastructure, improving deployment workflows, troubleshooti
 **Awards**
 
 - Infosys Insta Award – 2023.
-- Project Outstanding Performance Award – 2024.
-
----
-
-## 📊 GitHub Statistics
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Swapnilkarekar&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Swapnilkarekar\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Swapnilkarekar&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Swapnilkarekar\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Swapnilkarekar&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Swapnilkarekar\&theme=tokyonight\&hide_border=true)" /> \</p>
+- [Project Outstanding Performance Award – 2024](https://lnkd.in/p/d5y3VC3y).
 
 ---
 
