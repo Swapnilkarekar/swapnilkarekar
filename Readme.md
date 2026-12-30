@@ -79,21 +79,20 @@ I enjoy automating infrastructure, improving deployment workflows, troubleshooti
 - [Project Outstanding Performance Award – 2024](https://lnkd.in/p/d5y3VC3y).
 
 ---
-
 ## 🤝 Connect With Me
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Swapnilkarekar](https://github.com/Swapnilkarekar)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/swapnil-karekar-72203968/](https://www.linkedin.com/in/swapnil-karekar-72203968/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:swapnil2karekar\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/Swapnilkarekar">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/swapnil-karekar-72203968/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:swapnil2karekar@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<i>Automating infrastructure | Simplifying deployments | Building reliable systems\</i>
-\</p>
+<p align="center">
+  <i>Automating infrastructure | Simplifying deployments | Building reliable systems</i>
+</p>
